@@ -10,13 +10,11 @@
 
 Знакомство с проектом предлагаю начать с интерактивного занятия. В одном блокноте собраны краткие теоретические пояснения, примеры кода, практические задания с автоматической проверкой, подсказки, эталонные решения и вопросы для самопроверки.
 
-### [Открыть лонгрид в Google Colab](https://colab.research.google.com/github/ss-ready/pytest-training/blob/main/02.%20%D0%A3%D1%87%D0%B5%D0%B1%D0%BD%D1%8B%D0%B5%20%D0%BC%D0%B0%D1%82%D0%B5%D1%80%D0%B8%D0%B0%D0%BB%D1%8B/%D0%9F%D0%B5%D1%80%D0%B2%D1%8B%D0%B9%20unit-%D1%82%D0%B5%D1%81%D1%82.ipynb)
-
-[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ss-ready/pytest-training/blob/main/02.%20%D0%A3%D1%87%D0%B5%D0%B1%D0%BD%D1%8B%D0%B5%20%D0%BC%D0%B0%D1%82%D0%B5%D1%80%D0%B8%D0%B0%D0%BB%D1%8B/%D0%9F%D0%B5%D1%80%D0%B2%D1%8B%D0%B9%20unit-%D1%82%D0%B5%D1%81%D1%82.ipynb)
+<a href="https://colab.research.google.com/github/ss-ready/pytest-training/blob/main/02.%20%D0%A3%D1%87%D0%B5%D0%B1%D0%BD%D1%8B%D0%B5%20%D0%BC%D0%B0%D1%82%D0%B5%D1%80%D0%B8%D0%B0%D0%BB%D1%8B/%D0%9F%D0%B5%D1%80%D0%B2%D1%8B%D0%B9%20unit-%D1%82%D0%B5%D1%81%D1%82.ipynb"><img src="https://colab.research.google.com/assets/colab-badge.svg" width="190" alt="Open in Colab"></a>
 
 Для выполнения кода потребуется аккаунт Google. Устанавливать Python, pytest и IDE на свой компьютер для практической части не нужно.
 
-1. Откройте блокнот по ссылке выше.
+1. Откройте блокнот кнопкой Open in Colab.
 2. При необходимости войдите в аккаунт Google и сохраните свою копию на Google Диске.
 3. Запустите ячейку подготовки среды и выполняйте задания по порядку.
 
