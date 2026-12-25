@@ -9,5 +9,5 @@ def test_normalize_login_with_spaces():
     # Act — вызов функции
     actual = normalize_login(login)
 
-    # Assert — сравнение с требованием
+    # Assert — сравнение с заранее известным ожиданием по требованиям
     assert actual == expected
